@@ -596,11 +596,12 @@ a:focus-visible {
   }
   .collection-tools {
     align-items: center;
+    flex-wrap: wrap;
     gap: 8px;
     padding: 17px 0 10px;
   }
   .filter-tabs {
-    flex: 1;
+    flex: 1 1 100%;
     min-width: 0;
   }
   .filter-tabs button {

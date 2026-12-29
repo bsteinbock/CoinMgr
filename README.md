@@ -33,7 +33,11 @@ Keep item IDs unchanged when editing dates or counts so saved browser progress r
 
 ## Progress and privacy
 
-The site saves found counts in local storage in the current browser. They do not sync to another browser or device. Use **Export progress** to download a JSON backup. The catalog's `found` values are initial values; interactive updates are stored separately and take precedence in that browser.
+The site saves found counts in local storage in the current browser. They do not sync to another browser or device. The catalog's `found` values are initial values; interactive updates are stored separately and take precedence in that browser.
+
+Use **Download updated catalog** to download `coin-catalog.json` with found counts subtracted from needed counts. Completed entries are omitted, and the remaining entries have their `found` counts reset to zero. This uses all entries regardless of the selected filter and does not change the current catalog or saved progress. Replace `public/coin-catalog.json` with the downloaded file to publish it.
+
+Before using the replacement catalog, record any additional progress you want to keep and clear this site's saved browser data in each browser that has tracked progress. Otherwise, saved found counts still take precedence and will be counted again against the reduced needed counts. Clearing site data removes all locally saved progress, including changes made since the catalog was downloaded.
 
 GitHub Pages is static hosting and cannot write changes back to the repository. The catalog and built site are public, so do not put private collection information in this repository. A private, shared, or cross-device collection would need a backend or a private app rather than GitHub Pages alone.
 

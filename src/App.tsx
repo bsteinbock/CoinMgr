@@ -164,8 +164,14 @@ function App() {
     <div className="app-shell">
       <main>
         <section className="intro">
-          <div>
-            <h1>Needed Coins</h1>
+          <div className="page-title">
+            <img
+              className="brand-icon"
+              src={`${import.meta.env.BASE_URL}icon-512.png`}
+              alt=""
+              aria-hidden="true"
+            />
+            <h1>Coin Manager</h1>
           </div>
         </section>
 
@@ -184,7 +190,7 @@ function App() {
             ))}
           </div>
           <button className="export-button" type="button" onClick={exportCatalog} disabled={!catalog}>
-            Download updated catalog
+            Download catalog
           </button>
         </section>
 

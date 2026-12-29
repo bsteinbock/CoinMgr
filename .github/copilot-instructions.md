@@ -1,4 +1,4 @@
-# Coin Ledger workspace guidance
+# Coin Manager workspace guidance
 
 - The public collection catalog is `public/coin-catalog.json`; all published content is visible to visitors.
 - Found counts are persisted in browser local storage and are not synchronized across devices.

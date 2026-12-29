@@ -1,4 +1,4 @@
-# Coin Ledger
+# Coin Manager
 
 A static coin and coin-set tracker built with React, TypeScript, and Vite. It is designed for GitHub Pages: the catalog is a JSON file in the repository, and found counts are saved in the current browser.
 
@@ -61,7 +61,7 @@ After the site has been published:
 1. On your iPhone, open **Safari** and go to `https://bsteinbock.github.io/CoinMgr/`.
 2. Tap the **Share** button (the square with an upward arrow).
 3. Scroll the share sheet and tap **Add to Home Screen**. If you do not see it, scroll to the bottom and check **Edit Actions**.
-4. Keep or edit the name, such as **Coin Ledger**, then tap **Add**.
+4. Keep or edit the name, such as **Coin Mgr**, then tap **Add**.
 5. Tap the new icon on your Home Screen to open the site. The icon comes from `public/apple-touch-icon.png`.
 
 Depending on your iOS version, the Add to Home Screen screen may offer an **Open as Web App** option. Enable it if you want the site to open in its own app-style window. This creates a Home Screen shortcut to the website, not an App Store or native iPhone app. The site needs an internet connection, and collection progress is stored locally rather than synced across devices.

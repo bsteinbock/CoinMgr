@@ -22,7 +22,7 @@ type Catalog = {
   sets: CoinSet[];
 };
 
-type ViewFilter = 'all' | 'needed' | 'complete';
+type ViewFilter = 'all' | 'needed';
 
 const STORAGE_KEY = 'coinmgr:found-counts:v1';
 
@@ -88,7 +88,7 @@ function App() {
   const [loadError, setLoadError] = useState(false);
   const [foundCounts, setFoundCounts] = useState<Record<string, number>>(loadFoundCounts);
   const [filter, setFilter] = useState<ViewFilter>('all');
-  const [expandedSets, setExpandedSets] = useState<Record<string, boolean>>({});
+  const [expandedSetId, setExpandedSetId] = useState<string | null>(null);
 
   useEffect(() => {
     let active = true;
@@ -111,6 +111,15 @@ function App() {
   }, []);
 
   useEffect(() => {
+    if (expandedSetId === null) return;
+
+    document.getElementById(`heading-${expandedSetId}`)?.scrollIntoView({
+      behavior: 'smooth',
+      block: 'start',
+    });
+  }, [expandedSetId]);
+
+  useEffect(() => {
     try {
       window.localStorage.setItem(STORAGE_KEY, JSON.stringify(foundCounts));
     } catch (error) {
@@ -124,11 +133,7 @@ function App() {
       ...set,
       items: set.items.filter((item) => {
         const found = getFound(item);
-        const matchesFilter =
-          filter === 'all' ||
-          (filter === 'needed' && found < item.needed) ||
-          (filter === 'complete' && found >= item.needed);
-        return matchesFilter;
+        return filter === 'all' || found < item.needed;
       }),
     }))
     .filter((set) => set.items.length > 0);
@@ -166,7 +171,7 @@ function App() {
 
         <section className="collection-tools" aria-label="Collection controls">
           <div className="filter-tabs" role="group" aria-label="Filter entries">
-            {(['all', 'needed', 'complete'] as const).map((option) => (
+            {(['all', 'needed'] as const).map((option) => (
               <button
                 type="button"
                 key={option}
@@ -174,7 +179,7 @@ function App() {
                 aria-pressed={filter === option}
                 onClick={() => setFilter(option)}
               >
-                {option === 'all' ? 'All entries' : option === 'needed' ? 'Still needed' : 'Complete'}
+                {option === 'all' ? 'All' : 'Needed'}
               </button>
             ))}
           </div>
@@ -196,7 +201,7 @@ function App() {
 
             return (
               <section className="set-section" key={set.id}>
-                <div className="set-heading">
+                <div className="set-heading" id={`heading-${set.id}`}>
                   <div>
                     <p className="eyebrow">
                       COLLECTION <span>{set.id.toUpperCase()}</span>
@@ -211,15 +216,14 @@ function App() {
                     <button
                       className="set-toggle"
                       type="button"
-                      aria-expanded={Boolean(expandedSets[set.id])}
+                      aria-label={`${expandedSetId === set.id ? 'Collapse' : 'Expand'} ${set.title}`}
+                      aria-expanded={expandedSetId === set.id}
                       aria-controls={`entries-${set.id}`}
-                      onClick={() => setExpandedSets((sets) => ({ ...sets, [set.id]: !sets[set.id] }))}
-                    >
-                      {expandedSets[set.id] ? 'Collapse entries' : 'Expand entries'}
-                    </button>
+                      onClick={() => setExpandedSetId((currentId) => (currentId === set.id ? null : set.id))}
+                    ></button>
                   </div>
                 </div>
-                <div id={`entries-${set.id}`} className="set-entries" hidden={!expandedSets[set.id]}>
+                <div id={`entries-${set.id}`} className="set-entries" hidden={expandedSetId !== set.id}>
                   <div className="column-head" aria-hidden="true">
                     <span>Date</span>
                     <span>Mint</span>
@@ -277,7 +281,6 @@ function App() {
       <footer className="page-footer">
         <span>CATALOG: PUBLIC JSON</span>
         <span>PROGRESS: SAVED IN THIS BROWSER</span>
-        <span>KEEPING THE HUNT HONEST.</span>
       </footer>
     </div>
   );

@@ -49,3 +49,19 @@ GitHub Pages is static hosting and cannot write changes back to the repository. 
 4. After the deployment succeeds, open `https://bsteinbock.github.io/CoinMgr/`.
 
 The workflow in `.github/workflows/deploy.yml` builds and publishes the site. The Vite configuration reads the repository name from GitHub Actions so project-site assets work under the repository path. Change the workflow branch if your default branch is not `main`.
+
+## Icons
+
+The browser favicon is `public/favicon.ico`, replacing the previous `public/favicon.svg`. The iPhone Home Screen icon uses `public/apple-touch-icon.png`. Additional PNG icon assets are `public/icon-192.png`, `public/icon-512.png`, and the 1024-pixel source image `public/coinmgr-icon-master-1024.png`.
+
+## Add to your iPhone Home Screen
+
+After the site has been published:
+
+1. On your iPhone, open **Safari** and go to `https://bsteinbock.github.io/CoinMgr/`.
+2. Tap the **Share** button (the square with an upward arrow).
+3. Scroll the share sheet and tap **Add to Home Screen**. If you do not see it, scroll to the bottom and check **Edit Actions**.
+4. Keep or edit the name, such as **Coin Ledger**, then tap **Add**.
+5. Tap the new icon on your Home Screen to open the site. The icon comes from `public/apple-touch-icon.png`.
+
+Depending on your iOS version, the Add to Home Screen screen may offer an **Open as Web App** option. Enable it if you want the site to open in its own app-style window. This creates a Home Screen shortcut to the website, not an App Store or native iPhone app. The site needs an internet connection, and collection progress is stored locally rather than synced across devices.

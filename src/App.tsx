@@ -132,10 +132,12 @@ function App() {
   const visibleSets = (catalog?.sets ?? [])
     .map((set) => ({
       ...set,
-      items: set.items.filter((item) => {
-        const found = getFound(item);
-        return filter === 'all' || found < item.needed;
-      }),
+      items: set.items
+        .filter((item) => {
+          const found = getFound(item);
+          return filter === 'all' || found < item.needed;
+        })
+        .sort((a, b) => a.date.localeCompare(b.date, undefined, { numeric: true })),
     }))
     .filter((set) => set.items.length > 0);
 

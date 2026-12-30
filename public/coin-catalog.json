@@ -4,7 +4,13 @@
       "id": "lincoln-pennies",
       "title": "Lincoln Pennies",
       "description": "Various Lincoln pennies.",
-      "items": [{ "id": "cent-2025-d", "date": "2025", "mintMark": "D", "needed": 1, "found": 0 }]
+      "items": [
+        { "id": "cent-2025-d", "date": "2025", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "cent-2009-d", "date": "2009", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "cent-2009-p", "date": "2009", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "cent-1973-s", "date": "1973", "mintMark": "S", "needed": 1, "found": 0 },
+        { "id": "cent-1969-p", "date": "1969", "mintMark": "P", "needed": 1, "found": 0 }
+      ]
     },
     {
       "id": "wheat-pennies",

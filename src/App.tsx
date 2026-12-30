@@ -128,6 +128,7 @@ function App() {
   }, [foundCounts]);
 
   const getFound = (item: CoinItem) => foundCounts[item.id] ?? item.found;
+  const hasFoundCoins = (catalog?.sets ?? []).some((set) => set.items.some((item) => getFound(item) > 0));
   const visibleSets = (catalog?.sets ?? [])
     .map((set) => ({
       ...set,
@@ -175,7 +176,10 @@ function App() {
           </div>
         </section>
 
-        <section className="collection-tools" aria-label="Collection controls">
+        <section
+          className={`collection-tools${hasFoundCoins ? ' has-export' : ''}`}
+          aria-label="Collection controls"
+        >
           <div className="filter-tabs" role="group" aria-label="Filter entries">
             {(['all', 'needed'] as const).map((option) => (
               <button
@@ -189,9 +193,11 @@ function App() {
               </button>
             ))}
           </div>
-          <button className="export-button" type="button" onClick={exportCatalog} disabled={!catalog}>
-            Download catalog
-          </button>
+          {hasFoundCoins && (
+            <button className="export-button" type="button" onClick={exportCatalog}>
+              Download catalog
+            </button>
+          )}
         </section>
 
         {loadError && (
@@ -209,9 +215,6 @@ function App() {
               <section className="set-section" key={set.id}>
                 <div className="set-heading" id={`heading-${set.id}`}>
                   <div>
-                    <p className="eyebrow">
-                      COLLECTION <span>{set.id.toUpperCase()}</span>
-                    </p>
                     <h2>{set.title}</h2>
                     {set.description && <p className="set-description">{set.description}</p>}
                   </div>

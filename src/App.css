@@ -661,9 +661,12 @@ a:focus-visible {
   }
   .collection-tools {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 112px;
+    grid-template-columns: minmax(0, 1fr);
     gap: 8px;
     padding: 14px 0 12px;
+  }
+  .collection-tools.has-export {
+    grid-template-columns: minmax(0, 1fr) 112px;
   }
   .filter-tabs {
     width: 100%;
@@ -769,6 +772,9 @@ a:focus-visible {
     width: min(100% - 28px, 540px);
   }
   .collection-tools {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .collection-tools.has-export {
     grid-template-columns: minmax(0, 1fr) 104px;
   }
   .filter-tabs button {

@@ -1,0 +1,2755 @@
+{
+  "sets": [
+    {
+      "id": "lincoln-pennies",
+      "title": "Lincoln Pennies",
+      "description": "Various Lincoln pennies.",
+      "items": [
+        { "id": "cent-2025-d", "date": "2025", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        {
+          "id": "cent-2009-d",
+          "date": "2009",
+          "style": "Birth and Early Childhood in Kentucky",
+          "mintMark": "D",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "cent-2009-p",
+          "date": "2009",
+          "style": "Birth and Early Childhood in Kentucky",
+          "mintMark": "P",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "cent-2009-formative-d",
+          "date": "2009",
+          "style": "Formative Years in Indiana",
+          "mintMark": "D",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "cent-2009-formative-p",
+          "date": "2009",
+          "style": "Formative Years in Indiana",
+          "mintMark": "P",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "cent-2009-presidency-d",
+          "date": "2009",
+          "style": "Presidency in Washington, D.C.",
+          "mintMark": "D",
+          "needed": 1,
+          "found": 0
+        },
+
+        {
+          "id": "cent-2009-presidency-p",
+          "date": "2009",
+          "style": "Presidency in Washington, D.C.",
+          "mintMark": "P",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "cent-2009-professional-d",
+          "date": "2009",
+          "style": "Professional Life in Illinois",
+          "mintMark": "D",
+          "needed": 1,
+          "found": 0
+        },
+
+        {
+          "id": "cent-2009-professional-p",
+          "date": "2009",
+          "style": "Professional Life in Illinois",
+          "mintMark": "P",
+          "needed": 1,
+          "found": 0
+        },
+
+        { "id": "cent-1973-s", "date": "1973", "style": "", "mintMark": "S", "needed": 1, "found": 0 },
+        { "id": "cent-1969-p", "date": "1969", "style": "", "mintMark": "P", "needed": 1, "found": 0 }
+      ]
+    },
+    {
+      "id": "wheat-pennies",
+      "title": "Wheat Pennies",
+      "description": "Lincoln cents issued from 1909 through 1958.",
+      "items": [
+        { "id": "wheat-1909-s", "date": "1909", "style": "", "mintMark": "S", "needed": 1, "found": 0 },
+        { "id": "wheat-1911-d", "date": "1911", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "wheat-1911-s", "date": "1911", "style": "", "mintMark": "S", "needed": 1, "found": 0 },
+        { "id": "wheat-1912-d", "date": "1912", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "wheat-1912-s", "date": "1912", "style": "", "mintMark": "S", "needed": 1, "found": 0 },
+        { "id": "wheat-1913-d", "date": "1913", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "wheat-1913-s", "date": "1913", "style": "", "mintMark": "S", "needed": 1, "found": 0 },
+        { "id": "wheat-1914-p", "date": "1914", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "wheat-1914-d", "date": "1914", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "wheat-1914-s", "date": "1914", "style": "", "mintMark": "S", "needed": 1, "found": 0 },
+        { "id": "wheat-1915-p", "date": "1915", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "wheat-1915-d", "date": "1915", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "wheat-1915-s", "date": "1915", "style": "", "mintMark": "S", "needed": 1, "found": 0 },
+        { "id": "wheat-1923-s", "date": "1923", "style": "", "mintMark": "S", "needed": 1, "found": 0 },
+        { "id": "wheat-1931-s", "date": "1931", "style": "", "mintMark": "S", "needed": 1, "found": 0 },
+        { "id": "wheat-1932-p", "date": "1932", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "wheat-1933-p", "date": "1933", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "wheat-1933-d", "date": "1933", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "wheat-1954-p", "date": "1954", "style": "", "mintMark": "P", "needed": 1, "found": 0 }
+      ]
+    },
+    {
+      "id": "roosevelt-dimes",
+      "title": "Roosevelt Dimes",
+      "description": "Dimes 1965 to present",
+      "items": [
+        { "id": "roosevelt-1965-d", "date": "1965", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "roosevelt-1970-p", "date": "1970", "style": "", "mintMark": "P", "needed": 2, "found": 0 },
+        { "id": "roosevelt-1971-p", "date": "1971", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "roosevelt-1972-p", "date": "1972", "style": "", "mintMark": "P", "needed": 2, "found": 0 },
+        { "id": "roosevelt-1972-d", "date": "1972", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "roosevelt-1973-p", "date": "1973", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "roosevelt-1973-d", "date": "1973", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "roosevelt-1974-p", "date": "1974", "style": "", "mintMark": "P", "needed": 2, "found": 0 },
+        { "id": "roosevelt-1975-d", "date": "1975", "style": "", "mintMark": "D", "needed": 2, "found": 0 },
+        { "id": "roosevelt-1975-p", "date": "1975", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "roosevelt-1976-d", "date": "1976", "style": "", "mintMark": "D", "needed": 2, "found": 0 },
+        { "id": "roosevelt-1976-p", "date": "1976", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "roosevelt-1979-d", "date": "1979", "style": "", "mintMark": "D", "needed": 2, "found": 0 },
+        { "id": "roosevelt-1979-p", "date": "1979", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "roosevelt-1980-d", "date": "1980", "style": "", "mintMark": "D", "needed": 2, "found": 0 },
+        { "id": "roosevelt-1980-p", "date": "1980", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "roosevelt-1981-d", "date": "1981", "style": "", "mintMark": "D", "needed": 2, "found": 0 },
+        { "id": "roosevelt-1982-p", "date": "1982", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "roosevelt-1982-d", "date": "1982", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "roosevelt-1983-d", "date": "1983", "style": "", "mintMark": "D", "needed": 2, "found": 0 },
+        { "id": "roosevelt-1983-p", "date": "1983", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "roosevelt-1984-d", "date": "1984", "style": "", "mintMark": "D", "needed": 2, "found": 0 },
+        { "id": "roosevelt-1984-p", "date": "1984", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "roosevelt-1985-d", "date": "1985", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "roosevelt-1985-p", "date": "1985", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "roosevelt-1986-d", "date": "1986", "style": "", "mintMark": "D", "needed": 2, "found": 0 },
+        { "id": "roosevelt-1986-p", "date": "1986", "style": "", "mintMark": "P", "needed": 2, "found": 0 },
+        { "id": "roosevelt-1987-d", "date": "1987", "style": "", "mintMark": "D", "needed": 2, "found": 0 },
+        { "id": "roosevelt-1987-p", "date": "1987", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "roosevelt-1989-p", "date": "1989", "style": "", "mintMark": "P", "needed": 2, "found": 0 },
+        { "id": "roosevelt-1989-d", "date": "1989", "style": "", "mintMark": "D", "needed": 2, "found": 0 },
+        { "id": "roosevelt-1990-d", "date": "1990", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "roosevelt-1991-p", "date": "1991", "style": "", "mintMark": "P", "needed": 2, "found": 0 },
+        { "id": "roosevelt-1991-d", "date": "1991", "style": "", "mintMark": "D", "needed": 2, "found": 0 },
+        { "id": "roosevelt-1992-p", "date": "1992", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "roosevelt-1992-d", "date": "1992", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "roosevelt-1993-d", "date": "1993", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "roosevelt-1994-p", "date": "1994", "style": "", "mintMark": "P", "needed": 2, "found": 0 },
+        { "id": "roosevelt-1998-d", "date": "1998", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "roosevelt-2001-d", "date": "2001", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "roosevelt-2002-d", "date": "2002", "style": "", "mintMark": "D", "needed": 1, "found": 0 }
+      ]
+    },
+    {
+      "id": "Washington-quarters",
+      "title": "Washington Quarters",
+      "description": "Quarters issued from 1968 through 1988.",
+      "items": [
+        { "id": "washington-1968-d", "date": "1968", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "washington-1969-p", "date": "1969", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "washington-1969-d", "date": "1969", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "washington-1970-p", "date": "1970", "style": "", "mintMark": "P", "needed": 2, "found": 0 },
+        { "id": "washington-1971-p", "date": "1971", "style": "", "mintMark": "P", "needed": 2, "found": 0 },
+        { "id": "washington-1972-p", "date": "1972", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "washington-1972-d", "date": "1972", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "washington-1977-d", "date": "1977", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "washington-1982-p", "date": "1982", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "washington-1990-d", "date": "1990", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "washington-1991-d", "date": "1991", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "washington-1992-d", "date": "1992", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "washington-1993-d", "date": "1993", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "washington-1994-p", "date": "1994", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "washington-1998-p", "date": "1998", "style": "", "mintMark": "P", "needed": 1, "found": 0 }
+      ]
+    },
+    {
+      "id": "Kennedy-Half-Dollars",
+      "title": "Kennedy Half Dollars",
+      "description": "Half dollars issued from 1964 through present",
+      "items": [
+        { "id": "kennedy-1964-p", "date": "1964", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1964-d", "date": "1964", "style": "", "mintMark": "D  ", "needed": 1, "found": 0 },
+        { "id": "kennedy-1965-p", "date": "1965", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1965-d", "date": "1965", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1966-p", "date": "1966", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1966-d", "date": "1966", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1967-p", "date": "1967", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1967-d", "date": "1967", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1968-p", "date": "1968", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1968-d", "date": "1968", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1969-p", "date": "1969", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1969-d", "date": "1969", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1970-p", "date": "1970", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1970-d", "date": "1970", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1971-d", "date": "1971", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1972-p", "date": "1972", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1972-d", "date": "1972", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1973-p", "date": "1973", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1975-p", "date": "1975", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1975-d", "date": "1975", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1977-p", "date": "1977", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1977-d", "date": "1977", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1968-p", "date": "1968", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1968-d", "date": "1968", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1969-p", "date": "1969", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1969-d", "date": "1969", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1970-p", "date": "1970", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1970-d", "date": "1970", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1971-d", "date": "1971", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1972-p", "date": "1972", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1972-d", "date": "1972", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1973-p", "date": "1973", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1975-p", "date": "1975", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1975-d", "date": "1975", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1977-p", "date": "1977", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1977-d", "date": "1977", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1978-p", "date": "1978", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1978-d", "date": "1978", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1979-d", "date": "1979", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1980-p", "date": "1980", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1980-d", "date": "1980", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1981-p", "date": "1981", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1982-d", "date": "1982", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1983-p", "date": "1983", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1983-d", "date": "1983", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1984-d", "date": "1984", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1985-p", "date": "1985", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1985-d", "date": "1985", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1987-p", "date": "1987", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1987-d", "date": "1987", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1989-p", "date": "1989", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1989-d", "date": "1989", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1990-d", "date": "1990", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1991-p", "date": "1991", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1991-d", "date": "1991", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1992-d", "date": "1992", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1993-d", "date": "1993", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1994-p", "date": "1994", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1995-d", "date": "1995", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1996-d", "date": "1996", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1997-p", "date": "1997", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1997-d", "date": "1997", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-1998-p", "date": "1998", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1999-p", "date": "1999", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-1999-d", "date": "1999", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-2000-p", "date": "2000", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-2000-d", "date": "2000", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-2001-p", "date": "2001", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-2001-d", "date": "2001", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-2002-p", "date": "2002", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-2002-d", "date": "2002", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-2003-p", "date": "2003", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-2003-d", "date": "2003", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-2004-p", "date": "2004", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-2004-d", "date": "2004", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-2005-p", "date": "2005", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-2005-d", "date": "2005", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-2006-p", "date": "2006", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-2006-d", "date": "2006", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-2007-p", "date": "2007", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-2007-d", "date": "2007", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-2008-p", "date": "2008", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-2008-d", "date": "2008", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-2009-p", "date": "2009", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-2009-d", "date": "2009", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-2010-p", "date": "2010", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-2010-d", "date": "2010", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-2011-p", "date": "2011", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-2011-d", "date": "2011", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-2012-p", "date": "2012", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-2012-d", "date": "2012", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-2013-p", "date": "2013", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-2013-d", "date": "2013", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-2014-p", "date": "2014", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-2014-d", "date": "2014", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-2015-p", "date": "2015", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-2015-d", "date": "2015", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-2016-p", "date": "2016", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-2016-d", "date": "2016", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-2017-p", "date": "2017", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-2017-d", "date": "2017", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-2018-p", "date": "2018", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-2018-d", "date": "2018", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-2019-p", "date": "2019", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-2019-d", "date": "2019", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-2020-p", "date": "2020", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-2020-d", "date": "2020", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-2021-p", "date": "2021", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-2021-d", "date": "2021", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-2022-p", "date": "2022", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-2022-d", "date": "2022", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-2023-d", "date": "2023", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-2024-d", "date": "2024", "style": "", "mintMark": "D", "needed": 1, "found": 0 },
+        { "id": "kennedy-2025-p", "date": "2025", "style": "", "mintMark": "P", "needed": 1, "found": 0 },
+        { "id": "kennedy-2025-d", "date": "2025", "style": "", "mintMark": "D", "needed": 1, "found": 0 }
+      ]
+    },
+    {
+      "id": "proof-sets",
+      "title": "U.S. Proof Sets",
+      "description": "Complete annual sets, counted as one item each.",
+      "items": [
+        { "id": "proof-sets-2011", "date": "2011", "style": "", "mintMark": "N/A", "needed": 1, "found": 0 },
+        { "id": "proof-sets-2013", "date": "2013", "style": "", "mintMark": "N/A", "needed": 1, "found": 0 },
+        { "id": "proof-sets-2015", "date": "2015", "style": "", "mintMark": "N/A", "needed": 1, "found": 0 },
+        { "id": "proof-sets-2016", "date": "2016", "style": "", "mintMark": "N/A", "needed": 1, "found": 0 },
+        { "id": "proof-sets-2017", "date": "2017", "style": "", "mintMark": "N/A", "needed": 1, "found": 0 },
+        { "id": "proof-sets-2019", "date": "2019", "style": "", "mintMark": "N/A", "needed": 1, "found": 0 },
+        { "id": "proof-sets-2021", "date": "2021", "style": "", "mintMark": "N/A", "needed": 1, "found": 0 }
+      ]
+    },
+    {
+      "id": "state-quarters",
+      "title": "State Quarters",
+      "description": "United States 50 State Quarter collection (1999-2008).",
+      "items": [
+        {
+          "id": "quarter-1999-delaware-p",
+          "date": "1999",
+          "style": "Delaware",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-1999-delaware-d",
+          "date": "1999",
+          "style": "Delaware",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-1999-pennsylvania-p",
+          "date": "1999",
+          "style": "Pennsylvania",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-1999-pennsylvania-d",
+          "date": "1999",
+          "style": "Pennsylvania",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-1999-new-jersey-p",
+          "date": "1999",
+          "style": "New Jersey",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-1999-new-jersey-d",
+          "date": "1999",
+          "style": "New Jersey",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-1999-georgia-p",
+          "date": "1999",
+          "style": "Georgia",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-1999-georgia-d",
+          "date": "1999",
+          "style": "Georgia",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-1999-connecticut-p",
+          "date": "1999",
+          "style": "Connecticut",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-1999-connecticut-d",
+          "date": "1999",
+          "style": "Connecticut",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+
+        {
+          "id": "quarter-2000-massachusetts-p",
+          "date": "2000",
+          "style": "Massachusetts",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2000-massachusetts-d",
+          "date": "2000",
+          "style": "Massachusetts",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2000-maryland-p",
+          "date": "2000",
+          "style": "Maryland",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2000-maryland-d",
+          "date": "2000",
+          "style": "Maryland",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2000-south-carolina-p",
+          "date": "2000",
+          "style": "South Carolina",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2000-south-carolina-d",
+          "date": "2000",
+          "style": "South Carolina",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2000-new-hampshire-p",
+          "date": "2000",
+          "style": "New Hampshire",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2000-new-hampshire-d",
+          "date": "2000",
+          "style": "New Hampshire",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2000-virginia-p",
+          "date": "2000",
+          "style": "Virginia",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2000-virginia-d",
+          "date": "2000",
+          "style": "Virginia",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+
+        {
+          "id": "quarter-2001-new-york-p",
+          "date": "2001",
+          "style": "New York",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2001-new-york-d",
+          "date": "2001",
+          "style": "New York",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2001-north-carolina-p",
+          "date": "2001",
+          "style": "North Carolina",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2001-north-carolina-d",
+          "date": "2001",
+          "style": "North Carolina",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2001-rhode-island-p",
+          "date": "2001",
+          "style": "Rhode Island",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2001-rhode-island-d",
+          "date": "2001",
+          "style": "Rhode Island",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2001-vermont-p",
+          "date": "2001",
+          "style": "Vermont",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2001-vermont-d",
+          "date": "2001",
+          "style": "Vermont",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2001-kentucky-p",
+          "date": "2001",
+          "style": "Kentucky",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2001-kentucky-d",
+          "date": "2001",
+          "style": "Kentucky",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+
+        {
+          "id": "quarter-2002-tennessee-p",
+          "date": "2002",
+          "style": "Tennessee",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2002-tennessee-d",
+          "date": "2002",
+          "style": "Tennessee",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2002-ohio-p",
+          "date": "2002",
+          "style": "Ohio",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2002-ohio-d",
+          "date": "2002",
+          "style": "Ohio",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2002-louisiana-p",
+          "date": "2002",
+          "style": "Louisiana",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2002-louisiana-d",
+          "date": "2002",
+          "style": "Louisiana",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2002-indiana-p",
+          "date": "2002",
+          "style": "Indiana",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2002-indiana-d",
+          "date": "2002",
+          "style": "Indiana",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2002-mississippi-p",
+          "date": "2002",
+          "style": "Mississippi",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2002-mississippi-d",
+          "date": "2002",
+          "style": "Mississippi",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+
+        {
+          "id": "quarter-2003-illinois-p",
+          "date": "2003",
+          "style": "Illinois",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2003-illinois-d",
+          "date": "2003",
+          "style": "Illinois",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2003-alabama-p",
+          "date": "2003",
+          "style": "Alabama",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2003-alabama-d",
+          "date": "2003",
+          "style": "Alabama",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2003-maine-p",
+          "date": "2003",
+          "style": "Maine",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2003-maine-d",
+          "date": "2003",
+          "style": "Maine",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2003-missouri-p",
+          "date": "2003",
+          "style": "Missouri",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2003-missouri-d",
+          "date": "2003",
+          "style": "Missouri",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2003-arkansas-p",
+          "date": "2003",
+          "style": "Arkansas",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2003-arkansas-d",
+          "date": "2003",
+          "style": "Arkansas",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+
+        {
+          "id": "quarter-2004-michigan-p",
+          "date": "2004",
+          "style": "Michigan",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2004-michigan-d",
+          "date": "2004",
+          "style": "Michigan",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2004-florida-p",
+          "date": "2004",
+          "style": "Florida",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2004-florida-d",
+          "date": "2004",
+          "style": "Florida",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2004-texas-p",
+          "date": "2004",
+          "style": "Texas",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2004-texas-d",
+          "date": "2004",
+          "style": "Texas",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2004-iowa-p",
+          "date": "2004",
+          "style": "Iowa",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2004-iowa-d",
+          "date": "2004",
+          "style": "Iowa",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2004-wisconsin-p",
+          "date": "2004",
+          "style": "Wisconsin",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2004-wisconsin-d",
+          "date": "2004",
+          "style": "Wisconsin",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+
+        {
+          "id": "quarter-2005-california-p",
+          "date": "2005",
+          "style": "California",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2005-california-d",
+          "date": "2005",
+          "style": "California",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2005-minnesota-p",
+          "date": "2005",
+          "style": "Minnesota",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2005-minnesota-d",
+          "date": "2005",
+          "style": "Minnesota",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2005-oregon-p",
+          "date": "2005",
+          "style": "Oregon",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2005-oregon-d",
+          "date": "2005",
+          "style": "Oregon",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2005-kansas-p",
+          "date": "2005",
+          "style": "Kansas",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2005-kansas-d",
+          "date": "2005",
+          "style": "Kansas",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2005-west-virginia-p",
+          "date": "2005",
+          "style": "West Virginia",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2005-west-virginia-d",
+          "date": "2005",
+          "style": "West Virginia",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+
+        {
+          "id": "quarter-2006-nevada-p",
+          "date": "2006",
+          "style": "Nevada",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2006-nevada-d",
+          "date": "2006",
+          "style": "Nevada",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2006-nebraska-p",
+          "date": "2006",
+          "style": "Nebraska",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2006-nebraska-d",
+          "date": "2006",
+          "style": "Nebraska",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2006-colorado-p",
+          "date": "2006",
+          "style": "Colorado",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2006-colorado-d",
+          "date": "2006",
+          "style": "Colorado",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2006-north-dakota-p",
+          "date": "2006",
+          "style": "North Dakota",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2006-north-dakota-d",
+          "date": "2006",
+          "style": "North Dakota",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2006-south-dakota-p",
+          "date": "2006",
+          "style": "South Dakota",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2006-south-dakota-d",
+          "date": "2006",
+          "style": "South Dakota",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+
+        {
+          "id": "quarter-2007-montana-p",
+          "date": "2007",
+          "style": "Montana",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2007-montana-d",
+          "date": "2007",
+          "style": "Montana",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2007-washington-p",
+          "date": "2007",
+          "style": "Washington",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2007-washington-d",
+          "date": "2007",
+          "style": "Washington",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2007-idaho-p",
+          "date": "2007",
+          "style": "Idaho",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2007-idaho-d",
+          "date": "2007",
+          "style": "Idaho",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2007-wyoming-p",
+          "date": "2007",
+          "style": "Wyoming",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2007-wyoming-d",
+          "date": "2007",
+          "style": "Wyoming",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2007-utah-p",
+          "date": "2007",
+          "style": "Utah",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2007-utah-d",
+          "date": "2007",
+          "style": "Utah",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+
+        {
+          "id": "quarter-2008-oklahoma-p",
+          "date": "2008",
+          "style": "Oklahoma",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2008-oklahoma-d",
+          "date": "2008",
+          "style": "Oklahoma",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2008-new-mexico-p",
+          "date": "2008",
+          "style": "New Mexico",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2008-new-mexico-d",
+          "date": "2008",
+          "style": "New Mexico",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2008-arizona-p",
+          "date": "2008",
+          "style": "Arizona",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2008-arizona-d",
+          "date": "2008",
+          "style": "Arizona",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2008-alaska-p",
+          "date": "2008",
+          "style": "Alaska",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2008-alaska-d",
+          "date": "2008",
+          "style": "Alaska",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2008-hawaii-p",
+          "date": "2008",
+          "style": "Hawaii",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2008-hawaii-d",
+          "date": "2008",
+          "style": "Hawaii",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        }
+      ]
+    },
+    {
+      "id": "women-quarters",
+      "title": "U.S. Women Quarters",
+      "description": "American Women Quarters Program (2022-2025).",
+      "items": [
+        {
+          "id": "quarter-2022-maya-angelou-p",
+          "date": "2022",
+          "style": "Maya Angelou",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2022-maya-angelou-d",
+          "date": "2022",
+          "style": "Maya Angelou",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2022-sally-ride-p",
+          "date": "2022",
+          "style": "Dr. Sally Ride",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2022-sally-ride-d",
+          "date": "2022",
+          "style": "Dr. Sally Ride",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2022-wilma-mankiller-p",
+          "date": "2022",
+          "style": "Wilma Mankiller",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2022-wilma-mankiller-d",
+          "date": "2022",
+          "style": "Wilma Mankiller",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2022-nina-otero-warren-p",
+          "date": "2022",
+          "style": "Nina Otero-Warren",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2022-nina-otero-warren-d",
+          "date": "2022",
+          "style": "Nina Otero-Warren",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2022-anna-may-wong-p",
+          "date": "2022",
+          "style": "Anna May Wong",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2022-anna-may-wong-d",
+          "date": "2022",
+          "style": "Anna May Wong",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+
+        {
+          "id": "quarter-2023-bessie-coleman-p",
+          "date": "2023",
+          "style": "Bessie Coleman",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2023-bessie-coleman-d",
+          "date": "2023",
+          "style": "Bessie Coleman",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2023-edith-kanakaole-p",
+          "date": "2023",
+          "style": "Edith Kanakaʻole",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2023-edith-kanakaole-d",
+          "date": "2023",
+          "style": "Edith Kanakaʻole",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2023-eleanor-roosevelt-p",
+          "date": "2023",
+          "style": "Eleanor Roosevelt",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2023-eleanor-roosevelt-d",
+          "date": "2023",
+          "style": "Eleanor Roosevelt",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2023-jovita-idar-p",
+          "date": "2023",
+          "style": "Jovita Idar",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2023-jovita-idar-d",
+          "date": "2023",
+          "style": "Jovita Idar",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2023-maria-tallchief-p",
+          "date": "2023",
+          "style": "Maria Tallchief",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2023-maria-tallchief-d",
+          "date": "2023",
+          "style": "Maria Tallchief",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+
+        {
+          "id": "quarter-2024-pauli-murray-p",
+          "date": "2024",
+          "style": "Reverend Dr. Pauli Murray",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2024-pauli-murray-d",
+          "date": "2024",
+          "style": "Reverend Dr. Pauli Murray",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2024-patsy-mink-p",
+          "date": "2024",
+          "style": "Patsy Takemoto Mink",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2024-patsy-mink-d",
+          "date": "2024",
+          "style": "Patsy Takemoto Mink",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2024-mary-walker-p",
+          "date": "2024",
+          "style": "Dr. Mary Edwards Walker",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2024-mary-walker-d",
+          "date": "2024",
+          "style": "Dr. Mary Edwards Walker",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2024-celia-cruz-p",
+          "date": "2024",
+          "style": "Celia Cruz",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2024-celia-cruz-d",
+          "date": "2024",
+          "style": "Celia Cruz",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2024-zitkala-sa-p",
+          "date": "2024",
+          "style": "Zitkala-Ša",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2024-zitkala-sa-d",
+          "date": "2024",
+          "style": "Zitkala-Ša",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+
+        {
+          "id": "quarter-2025-ida-b-wells-p",
+          "date": "2025",
+          "style": "Ida B. Wells",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2025-ida-b-wells-d",
+          "date": "2025",
+          "style": "Ida B. Wells",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2025-juliette-gordon-low-p",
+          "date": "2025",
+          "style": "Juliette Gordon Low",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2025-juliette-gordon-low-d",
+          "date": "2025",
+          "style": "Juliette Gordon Low",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2025-vera-rubin-p",
+          "date": "2025",
+          "style": "Dr. Vera Rubin",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2025-vera-rubin-d",
+          "date": "2025",
+          "style": "Dr. Vera Rubin",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2025-stacey-park-milbern-p",
+          "date": "2025",
+          "style": "Stacey Park Milbern",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2025-stacey-park-milbern-d",
+          "date": "2025",
+          "style": "Stacey Park Milbern",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2025-althea-gibson-p",
+          "date": "2025",
+          "style": "Althea Gibson",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2025-althea-gibson-d",
+          "date": "2025",
+          "style": "Althea Gibson",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        }
+      ]
+    },
+    {
+      "id": "national-park-quarters",
+      "title": "National Park Quarters",
+      "description": "America the Beautiful Quarters Program (2010-2021).",
+      "items": [
+        {
+          "id": "quarter-2010-hot-springs-p",
+          "date": "2010",
+          "style": "Hot Springs National Park",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2010-hot-springs-d",
+          "date": "2010",
+          "style": "Hot Springs National Park",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2010-yellowstone-p",
+          "date": "2010",
+          "style": "Yellowstone National Park",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2010-yellowstone-d",
+          "date": "2010",
+          "style": "Yellowstone National Park",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2010-yosemite-p",
+          "date": "2010",
+          "style": "Yosemite National Park",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2010-yosemite-d",
+          "date": "2010",
+          "style": "Yosemite National Park",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2010-grand-canyon-p",
+          "date": "2010",
+          "style": "Grand Canyon National Park",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2010-grand-canyon-d",
+          "date": "2010",
+          "style": "Grand Canyon National Park",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2010-mount-hood-p",
+          "date": "2010",
+          "style": "Mount Hood National Forest",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2010-mount-hood-d",
+          "date": "2010",
+          "style": "Mount Hood National Forest",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+
+        {
+          "id": "quarter-2011-gettysburg-p",
+          "date": "2011",
+          "style": "Gettysburg National Military Park",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2011-gettysburg-d",
+          "date": "2011",
+          "style": "Gettysburg National Military Park",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2011-glacier-p",
+          "date": "2011",
+          "style": "Glacier National Park",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2011-glacier-d",
+          "date": "2011",
+          "style": "Glacier National Park",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2011-olympic-p",
+          "date": "2011",
+          "style": "Olympic National Park",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2011-olympic-d",
+          "date": "2011",
+          "style": "Olympic National Park",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2011-vicksburg-p",
+          "date": "2011",
+          "style": "Vicksburg National Military Park",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2011-vicksburg-d",
+          "date": "2011",
+          "style": "Vicksburg National Military Park",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2011-chickasaw-p",
+          "date": "2011",
+          "style": "Chickasaw National Recreation Area",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2011-chickasaw-d",
+          "date": "2011",
+          "style": "Chickasaw National Recreation Area",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+
+        {
+          "id": "quarter-2012-el-yunque-p",
+          "date": "2012",
+          "style": "El Yunque National Forest",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2012-el-yunque-d",
+          "date": "2012",
+          "style": "El Yunque National Forest",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2012-chaco-culture-p",
+          "date": "2012",
+          "style": "Chaco Culture National Historical Park",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2012-chaco-culture-d",
+          "date": "2012",
+          "style": "Chaco Culture National Historical Park",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2012-acadia-p",
+          "date": "2012",
+          "style": "Acadia National Park",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2012-acadia-d",
+          "date": "2012",
+          "style": "Acadia National Park",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2012-hawaii-volcanoes-p",
+          "date": "2012",
+          "style": "Hawaii Volcanoes National Park",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2012-hawaii-volcanoes-d",
+          "date": "2012",
+          "style": "Hawaii Volcanoes National Park",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2012-denali-p",
+          "date": "2012",
+          "style": "Denali National Park and Preserve",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2012-denali-d",
+          "date": "2012",
+          "style": "Denali National Park and Preserve",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+
+        {
+          "id": "quarter-2013-white-mountain-p",
+          "date": "2013",
+          "style": "White Mountain National Forest",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2013-white-mountain-d",
+          "date": "2013",
+          "style": "White Mountain National Forest",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2013-perrys-victory-p",
+          "date": "2013",
+          "style": "Perry's Victory and International Peace Memorial",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2013-perrys-victory-d",
+          "date": "2013",
+          "style": "Perry's Victory and International Peace Memorial",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2013-great-basin-p",
+          "date": "2013",
+          "style": "Great Basin National Park",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2013-great-basin-d",
+          "date": "2013",
+          "style": "Great Basin National Park",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2013-fort-mchenry-p",
+          "date": "2013",
+          "style": "Fort McHenry National Monument and Historic Shrine",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2013-fort-mchenry-d",
+          "date": "2013",
+          "style": "Fort McHenry National Monument and Historic Shrine",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2013-mount-rushmore-p",
+          "date": "2013",
+          "style": "Mount Rushmore National Memorial",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2013-mount-rushmore-d",
+          "date": "2013",
+          "style": "Mount Rushmore National Memorial",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+
+        {
+          "id": "quarter-2014-great-smoky-p",
+          "date": "2014",
+          "style": "Great Smoky Mountains National Park",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2014-great-smoky-d",
+          "date": "2014",
+          "style": "Great Smoky Mountains National Park",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2014-shenandoah-p",
+          "date": "2014",
+          "style": "Shenandoah National Park",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2014-shenandoah-d",
+          "date": "2014",
+          "style": "Shenandoah National Park",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2014-arches-p",
+          "date": "2014",
+          "style": "Arches National Park",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2014-arches-d",
+          "date": "2014",
+          "style": "Arches National Park",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2014-great-sand-dunes-p",
+          "date": "2014",
+          "style": "Great Sand Dunes National Park",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2014-great-sand-dunes-d",
+          "date": "2014",
+          "style": "Great Sand Dunes National Park",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2014-everglades-p",
+          "date": "2014",
+          "style": "Everglades National Park",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2014-everglades-d",
+          "date": "2014",
+          "style": "Everglades National Park",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+
+        {
+          "id": "quarter-2015-homestead-p",
+          "date": "2015",
+          "style": "Homestead National Monument of America",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2015-homestead-d",
+          "date": "2015",
+          "style": "Homestead National Monument of America",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2015-kisatchie-p",
+          "date": "2015",
+          "style": "Kisatchie National Forest",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2015-kisatchie-d",
+          "date": "2015",
+          "style": "Kisatchie National Forest",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2015-blue-ridge-p",
+          "date": "2015",
+          "style": "Blue Ridge Parkway",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2015-blue-ridge-d",
+          "date": "2015",
+          "style": "Blue Ridge Parkway",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2015-bombay-hook-p",
+          "date": "2015",
+          "style": "Bombay Hook National Wildlife Refuge",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2015-bombay-hook-d",
+          "date": "2015",
+          "style": "Bombay Hook National Wildlife Refuge",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2015-saratoga-p",
+          "date": "2015",
+          "style": "Saratoga National Historical Park",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2015-saratoga-d",
+          "date": "2015",
+          "style": "Saratoga National Historical Park",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+
+        {
+          "id": "quarter-2016-shawnee-p",
+          "date": "2016",
+          "style": "Shawnee National Forest",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2016-shawnee-d",
+          "date": "2016",
+          "style": "Shawnee National Forest",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2016-cumberland-gap-p",
+          "date": "2016",
+          "style": "Cumberland Gap National Historical Park",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2016-cumberland-gap-d",
+          "date": "2016",
+          "style": "Cumberland Gap National Historical Park",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2016-harpers-ferry-p",
+          "date": "2016",
+          "style": "Harpers Ferry National Historical Park",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2016-harpers-ferry-d",
+          "date": "2016",
+          "style": "Harpers Ferry National Historical Park",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2016-theodore-roosevelt-p",
+          "date": "2016",
+          "style": "Theodore Roosevelt National Park",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2016-theodore-roosevelt-d",
+          "date": "2016",
+          "style": "Theodore Roosevelt National Park",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2016-fort-moultrie-p",
+          "date": "2016",
+          "style": "Fort Moultrie at Fort Sumter National Monument",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2016-fort-moultrie-d",
+          "date": "2016",
+          "style": "Fort Moultrie at Fort Sumter National Monument",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+
+        {
+          "id": "quarter-2017-effigy-mounds-p",
+          "date": "2017",
+          "style": "Effigy Mounds National Monument",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2017-effigy-mounds-d",
+          "date": "2017",
+          "style": "Effigy Mounds National Monument",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2017-frederick-douglass-p",
+          "date": "2017",
+          "style": "Frederick Douglass National Historic Site",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2017-frederick-douglass-d",
+          "date": "2017",
+          "style": "Frederick Douglass National Historic Site",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2017-ozark-riverways-p",
+          "date": "2017",
+          "style": "Ozark National Scenic Riverways",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2017-ozark-riverways-d",
+          "date": "2017",
+          "style": "Ozark National Scenic Riverways",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2017-ellis-island-p",
+          "date": "2017",
+          "style": "Ellis Island National Monument",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2017-ellis-island-d",
+          "date": "2017",
+          "style": "Ellis Island National Monument",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2017-george-rogers-clark-p",
+          "date": "2017",
+          "style": "George Rogers Clark National Historical Park",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2017-george-rogers-clark-d",
+          "date": "2017",
+          "style": "George Rogers Clark National Historical Park",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+
+        {
+          "id": "quarter-2018-pictured-rocks-p",
+          "date": "2018",
+          "style": "Pictured Rocks National Lakeshore",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2018-pictured-rocks-d",
+          "date": "2018",
+          "style": "Pictured Rocks National Lakeshore",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2018-apostle-islands-p",
+          "date": "2018",
+          "style": "Apostle Islands National Lakeshore",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2018-apostle-islands-d",
+          "date": "2018",
+          "style": "Apostle Islands National Lakeshore",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2018-voyageurs-p",
+          "date": "2018",
+          "style": "Voyageurs National Park",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2018-voyageurs-d",
+          "date": "2018",
+          "style": "Voyageurs National Park",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2018-cumberland-island-p",
+          "date": "2018",
+          "style": "Cumberland Island National Seashore",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2018-cumberland-island-d",
+          "date": "2018",
+          "style": "Cumberland Island National Seashore",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2018-block-island-p",
+          "date": "2018",
+          "style": "Block Island National Wildlife Refuge",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2018-block-island-d",
+          "date": "2018",
+          "style": "Block Island National Wildlife Refuge",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+
+        {
+          "id": "quarter-2019-lowell-p",
+          "date": "2019",
+          "style": "Lowell National Historical Park",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2019-lowell-d",
+          "date": "2019",
+          "style": "Lowell National Historical Park",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2019-lowell-w",
+          "date": "2019",
+          "style": "Lowell National Historical Park",
+          "mintMark": "W",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2019-american-memorial-p",
+          "date": "2019",
+          "style": "American Memorial Park",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2019-american-memorial-d",
+          "date": "2019",
+          "style": "American Memorial Park",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2019-american-memorial-w",
+          "date": "2019",
+          "style": "American Memorial Park",
+          "mintMark": "W",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2019-war-pacific-p",
+          "date": "2019",
+          "style": "War in the Pacific National Historical Park",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2019-war-pacific-d",
+          "date": "2019",
+          "style": "War in the Pacific National Historical Park",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2019-war-pacific-w",
+          "date": "2019",
+          "style": "War in the Pacific National Historical Park",
+          "mintMark": "W",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2019-san-antonio-p",
+          "date": "2019",
+          "style": "San Antonio Missions National Historical Park",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2019-san-antonio-d",
+          "date": "2019",
+          "style": "San Antonio Missions National Historical Park",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2019-san-antonio-w",
+          "date": "2019",
+          "style": "San Antonio Missions National Historical Park",
+          "mintMark": "W",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2019-frank-church-p",
+          "date": "2019",
+          "style": "Frank Church River of No Return Wilderness",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2019-frank-church-d",
+          "date": "2019",
+          "style": "Frank Church River of No Return Wilderness",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2019-frank-church-w",
+          "date": "2019",
+          "style": "Frank Church River of No Return Wilderness",
+          "mintMark": "W",
+          "needed": 2,
+          "found": 0
+        },
+
+        {
+          "id": "quarter-2020-american-samoa-p",
+          "date": "2020",
+          "style": "National Park of American Samoa",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2020-american-samoa-d",
+          "date": "2020",
+          "style": "National Park of American Samoa",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2020-american-samoa-w",
+          "date": "2020",
+          "style": "National Park of American Samoa",
+          "mintMark": "W",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2020-weir-farm-p",
+          "date": "2020",
+          "style": "Weir Farm National Historic Site",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2020-weir-farm-d",
+          "date": "2020",
+          "style": "Weir Farm National Historic Site",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2020-weir-farm-w",
+          "date": "2020",
+          "style": "Weir Farm National Historic Site",
+          "mintMark": "W",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2020-salt-river-bay-p",
+          "date": "2020",
+          "style": "Salt River Bay National Historical Park and Ecological Preserve",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2020-salt-river-bay-d",
+          "date": "2020",
+          "style": "Salt River Bay National Historical Park and Ecological Preserve",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2020-salt-river-bay-w",
+          "date": "2020",
+          "style": "Salt River Bay National Historical Park and Ecological Preserve",
+          "mintMark": "W",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2020-marsh-billings-p",
+          "date": "2020",
+          "style": "Marsh-Billings-Rockefeller National Historical Park",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2020-marsh-billings-d",
+          "date": "2020",
+          "style": "Marsh-Billings-Rockefeller National Historical Park",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2020-marsh-billings-w",
+          "date": "2020",
+          "style": "Marsh-Billings-Rockefeller National Historical Park",
+          "mintMark": "W",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2020-tallgrass-prairie-p",
+          "date": "2020",
+          "style": "Tallgrass Prairie National Preserve",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2020-tallgrass-prairie-d",
+          "date": "2020",
+          "style": "Tallgrass Prairie National Preserve",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2020-tallgrass-prairie-w",
+          "date": "2020",
+          "style": "Tallgrass Prairie National Preserve",
+          "mintMark": "W",
+          "needed": 2,
+          "found": 0
+        },
+
+        {
+          "id": "quarter-2021-tuskegee-airmen-p",
+          "date": "2021",
+          "style": "Tuskegee Airmen National Historic Site",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2021-tuskegee-airmen-d",
+          "date": "2021",
+          "style": "Tuskegee Airmen National Historic Site",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        }
+      ]
+    },
+    {
+      "id": "2009-territory-quarters",
+      "title": "2009 District & U.S. Territories Quarters",
+      "description": "2009 District of Columbia and U.S. Territories Quarters Program.",
+      "items": [
+        {
+          "id": "quarter-2009-district-columbia-p",
+          "date": "2009",
+          "style": "District of Columbia",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2009-district-columbia-d",
+          "date": "2009",
+          "style": "District of Columbia",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2009-puerto-rico-p",
+          "date": "2009",
+          "style": "Puerto Rico",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2009-puerto-rico-d",
+          "date": "2009",
+          "style": "Puerto Rico",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2009-guam-p",
+          "date": "2009",
+          "style": "Guam",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2009-guam-d",
+          "date": "2009",
+          "style": "Guam",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2009-american-samoa-p",
+          "date": "2009",
+          "style": "American Samoa",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2009-american-samoa-d",
+          "date": "2009",
+          "style": "American Samoa",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2009-us-virgin-islands-p",
+          "date": "2009",
+          "style": "U.S. Virgin Islands",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2009-us-virgin-islands-d",
+          "date": "2009",
+          "style": "U.S. Virgin Islands",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2009-northern-mariana-islands-p",
+          "date": "2009",
+          "style": "Northern Mariana Islands",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "quarter-2009-northern-mariana-islands-d",
+          "date": "2009",
+          "style": "Northern Mariana Islands",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        }
+      ]
+    },
+    {
+      "id": "jefferson-nickels",
+      "title": "Jefferson Nickels",
+      "description": "Jefferson Nickel collection based on the handwritten list of needed coins.",
+      "items": [
+        {
+          "id": "nickel-1970-s",
+          "date": "1970",
+          "style": "",
+          "mintMark": "S",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "nickel-1970-p",
+          "date": "1970",
+          "style": "",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "nickel-1971-p",
+          "date": "1971",
+          "style": "",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "nickel-1972-p",
+          "date": "1972",
+          "style": "",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "nickel-1973-d",
+          "date": "1973",
+          "style": "",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "nickel-1974-p",
+          "date": "1974",
+          "style": "",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "nickel-1975-p",
+          "date": "1975",
+          "style": "",
+          "mintMark": "P",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "nickel-1976-p",
+          "date": "1976",
+          "style": "",
+          "mintMark": "P",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "nickel-1977-d",
+          "date": "1977",
+          "style": "",
+          "mintMark": "D",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "nickel-1978-p",
+          "date": "1978",
+          "style": "",
+          "mintMark": "P",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "nickel-1978-d",
+          "date": "1978",
+          "style": "",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "nickel-1979-d",
+          "date": "1979",
+          "style": "",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "nickel-1980-d",
+          "date": "1980",
+          "style": "",
+          "mintMark": "D",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "nickel-1981-d",
+          "date": "1981",
+          "style": "",
+          "mintMark": "D",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "nickel-1982-p",
+          "date": "1982",
+          "style": "",
+          "mintMark": "P",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "nickel-1982-d",
+          "date": "1982",
+          "style": "",
+          "mintMark": "D",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "nickel-1983-d",
+          "date": "1983",
+          "style": "",
+          "mintMark": "D",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "nickel-1984-d",
+          "date": "1984",
+          "style": "",
+          "mintMark": "D",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "nickel-1985-d",
+          "date": "1985",
+          "style": "",
+          "mintMark": "D",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "nickel-1987-d",
+          "date": "1987",
+          "style": "",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "nickel-1988-d",
+          "date": "1988",
+          "style": "",
+          "mintMark": "D",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "nickel-1990-d",
+          "date": "1990",
+          "style": "",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "nickel-1997-d",
+          "date": "1997",
+          "style": "",
+          "mintMark": "D",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "nickel-2003-d",
+          "date": "2003",
+          "style": "",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        }
+      ]
+    }
+  ]
+}

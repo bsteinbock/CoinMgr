@@ -23,7 +23,9 @@ Edit `public/coin-catalog.json`. Each collection has an `id`, `title`, optional 
     {
       "id": "wheat-pennies",
       "title": "Wheat Pennies",
-      "items": [{ "id": "wheat-1909-p", "date": "1909", "style": "", "mintMark": "P", "needed": 1, "found": 0 }]
+      "items": [
+        { "id": "wheat-1909-p", "date": "1909", "style": "", "mintMark": "P", "needed": 1, "found": 0 }
+      ]
     }
   ]
 }

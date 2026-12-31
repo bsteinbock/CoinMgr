@@ -2551,6 +2551,205 @@
           "found": 0
         }
       ]
+    },
+    {
+      "id": "jefferson-nickels",
+      "title": "Jefferson Nickels",
+      "description": "Jefferson Nickel collection based on the handwritten list of needed coins.",
+      "items": [
+        {
+          "id": "nickel-1970-s",
+          "date": "1970",
+          "style": "",
+          "mintMark": "S",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "nickel-1970-p",
+          "date": "1970",
+          "style": "",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "nickel-1971-p",
+          "date": "1971",
+          "style": "",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "nickel-1972-p",
+          "date": "1972",
+          "style": "",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "nickel-1973-d",
+          "date": "1973",
+          "style": "",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "nickel-1974-p",
+          "date": "1974",
+          "style": "",
+          "mintMark": "P",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "nickel-1975-p",
+          "date": "1975",
+          "style": "",
+          "mintMark": "P",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "nickel-1976-p",
+          "date": "1976",
+          "style": "",
+          "mintMark": "P",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "nickel-1977-d",
+          "date": "1977",
+          "style": "",
+          "mintMark": "D",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "nickel-1978-p",
+          "date": "1978",
+          "style": "",
+          "mintMark": "P",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "nickel-1978-d",
+          "date": "1978",
+          "style": "",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "nickel-1979-d",
+          "date": "1979",
+          "style": "",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "nickel-1980-d",
+          "date": "1980",
+          "style": "",
+          "mintMark": "D",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "nickel-1981-d",
+          "date": "1981",
+          "style": "",
+          "mintMark": "D",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "nickel-1982-p",
+          "date": "1982",
+          "style": "",
+          "mintMark": "P",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "nickel-1982-d",
+          "date": "1982",
+          "style": "",
+          "mintMark": "D",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "nickel-1983-d",
+          "date": "1983",
+          "style": "",
+          "mintMark": "D",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "nickel-1984-d",
+          "date": "1984",
+          "style": "",
+          "mintMark": "D",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "nickel-1985-d",
+          "date": "1985",
+          "style": "",
+          "mintMark": "D",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "nickel-1987-d",
+          "date": "1987",
+          "style": "",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "nickel-1988-d",
+          "date": "1988",
+          "style": "",
+          "mintMark": "D",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "nickel-1990-d",
+          "date": "1990",
+          "style": "",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        },
+        {
+          "id": "nickel-1997-d",
+          "date": "1997",
+          "style": "",
+          "mintMark": "D",
+          "needed": 1,
+          "found": 0
+        },
+        {
+          "id": "nickel-2003-d",
+          "date": "2003",
+          "style": "",
+          "mintMark": "D",
+          "needed": 2,
+          "found": 0
+        }
+      ]
     }
   ]
 }

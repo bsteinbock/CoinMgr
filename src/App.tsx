@@ -6,6 +6,7 @@ type MintMark = 'P' | 'D' | 'S' | 'N/A';
 type CoinItem = {
   id: string;
   date: string;
+  style: string;
   mintMark: MintMark;
   needed: number;
   found: number;
@@ -252,7 +253,10 @@ function App() {
                           key={item.id}
                           role="listitem"
                         >
-                          <span className="coin-date">{item.date}</span>
+                          <span className="coin-date">
+                            {item.date}
+                            {item.style && <span className="coin-style">{item.style}</span>}
+                          </span>
                           <span className={`mint-mark mint-${item.mintMark.replace('/', '').toLowerCase()}`}>
                             {item.mintMark}
                           </span>
@@ -260,7 +264,7 @@ function App() {
                           <div className="found-control">
                             <button
                               type="button"
-                              aria-label={`Decrease found count for ${item.date} ${item.mintMark}`}
+                              aria-label={`Decrease found count for ${[item.date, item.style, item.mintMark].filter(Boolean).join(' ')}`}
                               onClick={() => changeFound(item, -1)}
                               disabled={found === 0}
                             >
@@ -271,7 +275,7 @@ function App() {
                             </span>
                             <button
                               type="button"
-                              aria-label={`Increase found count for ${item.date} ${item.mintMark}`}
+                              aria-label={`Increase found count for ${[item.date, item.style, item.mintMark].filter(Boolean).join(' ')}`}
                               onClick={() => changeFound(item, 1)}
                             >
                               +

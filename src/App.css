@@ -534,6 +534,10 @@ h1 {
   font-family: inherit;
   font-size: 17px;
 }
+.coin-style {
+  display: block;
+  font-size: 0.8em;
+}
 .mint-mark {
   display: grid;
   min-width: 33px;

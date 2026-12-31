@@ -15,7 +15,7 @@ Prettier is configured as the workspace formatter and runs on save when the reco
 
 ## Edit the catalog
 
-Edit `public/coin-catalog.json`. Each collection has an `id`, `title`, optional `description`, and `items` array. Every item needs a unique, stable `id`, `date`, `mintMark` (`P`, `D`, `S`, or `N/A`), `needed` count, and starting `found` count.
+Edit `public/coin-catalog.json`. Each collection has an `id`, `title`, optional `description`, and `items` array. Every item needs a unique, stable `id`, `date`, `style`, `mintMark` (`P`, `D`, `S`, or `N/A`), `needed` count, and starting `found` count. Set `style` to an empty string when there is no style to display.
 
 ```json
 {
@@ -23,7 +23,7 @@ Edit `public/coin-catalog.json`. Each collection has an `id`, `title`, optional 
     {
       "id": "wheat-pennies",
       "title": "Wheat Pennies",
-      "items": [{ "id": "wheat-1909-p", "date": "1909", "mintMark": "P", "needed": 1, "found": 0 }]
+      "items": [{ "id": "wheat-1909-p", "date": "1909", "style": "", "mintMark": "P", "needed": 1, "found": 0 }]
     }
   ]
 }
